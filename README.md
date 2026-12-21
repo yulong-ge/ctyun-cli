@@ -1,5 +1,7 @@
 # ctyun-cli
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 天翼云科研助手（esx.ctyun.cn）命令行工具。管理 GPU 开发机、队列资源、训练作业、推理服务、科研文件存储、自定义镜像与 SSH 公钥，支持脚本化调用（JSON 输出、非零退出码）。
 
 ## 功能
@@ -120,3 +122,7 @@ ctyun env list --json | jq '.[0].id'
 ## 相关项目
 
 - 接口文档：`docs/api/`（官方 OpenAPI 与控制台接口的本地化文档）
+
+## 许可
+
+本仓库自有代码与文档采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License）。`docs/api/official/data/apis/*.json` 中的天翼云官方 API 文档快照不纳入 `MITNC-1.0` 授权范围，其权利归天翼云所有。

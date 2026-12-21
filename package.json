@@ -23,7 +23,7 @@
     "cli",
     "gpu"
   ],
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "scripts": {
     "test": "node --test test/cli.test.mjs"
